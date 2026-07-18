@@ -1,0 +1,13 @@
+<!-- skip-glyph — from Figma node 10:8. White stroke; tint at call site. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path
+        android:pathData="M10,3.33331V12.6666M3.33334,3.33331L8.66668,7.99998L3.33334,12.6666V3.33331Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.33333"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

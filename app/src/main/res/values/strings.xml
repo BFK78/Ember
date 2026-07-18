@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Ember</string>
+
+    <!-- Question screen -->
+    <string name="question_progress">Question %1$d of %2$d</string>
+    <string name="streak_reset_note">Streak reset — back to 0</string>
+    <string name="loading_questions">Loading questions…</string>
+    <string name="action_try_again">Try again</string>
+    <string name="action_skip_question">Skip question</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="cd_correct_answer">Correct</string>
+    <string name="cd_wrong_answer">Incorrect</string>
+
+    <!-- Streak banner / auto-advance footer -->
+    <string name="banner_streak_ignited">You\'re on fire — %1$d streak</string>
+    <string name="footer_streak_title">You\'re on fire!</string>
+    <string name="footer_streak_subtitle">%1$d correct in a row · auto-advancing in 2s</string>
+    <string name="footer_correct_title">Nice — that\'s correct</string>
+    <string name="footer_correct_subtitle">Auto-advancing to the next question in 1s</string>
+    <string name="footer_wrong_title_reset">Not quite — streak reset</string>
+    <string name="footer_wrong_title">Not quite</string>
+    <string name="footer_wrong_subtitle">The answer was %1$s · advancing in 2s</string>
+
+    <!-- Results screen -->
+    <string name="results_title">Quiz complete</string>
+    <string name="label_correct">Correct</string>
+    <string name="label_skipped">Skipped</string>
+    <string name="label_longest_streak">Longest streak</string>
+    <string name="action_restart">Restart Quiz</string>
+    <string name="action_review">Review answers</string>
+</resources>
